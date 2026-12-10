@@ -1,3 +1,5 @@
 # kelompok_9
 
-A new Flutter project.
+LAPORAN STUDI PRAKTIKAL EKSPERIMEN
+Login and Register + SQFLite (Flutter)
+
